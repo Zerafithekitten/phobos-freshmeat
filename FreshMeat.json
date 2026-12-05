@@ -1,0 +1,51 @@
+{
+  "phobos_plugin": "1.0",
+  "kennung": "fresh-meat",
+  "name": "FreshMeat",
+  "version": "1.0.0",
+  "beschreibung": "Listet Mitglieder für eine einstellbare Frist ab Erhalt der Verifizierungsrolle. Prey können ihren Eintrag ausblenden.",
+  "einstellungen": [
+    {
+      "name": "list_channel",
+      "art": "kanal",
+      "titel": "FreshMeat-Kanal",
+      "pflicht": true
+    },
+    {
+      "name": "privacy_channel",
+      "art": "kanal",
+      "titel": "Kanal für die Opt-out-Buttons",
+      "pflicht": true
+    },
+    {
+      "name": "verified_role",
+      "art": "rolle",
+      "titel": "Verifizierungsrolle",
+      "pflicht": true
+    },
+    {
+      "name": "prey_role",
+      "art": "rolle",
+      "titel": "Prey-Rolle für die Buttons",
+      "pflicht": true
+    },
+    {
+      "name": "days",
+      "art": "zahl",
+      "titel": "Tage seit Erhalt der Verifizierungsrolle (7–30)",
+      "pflicht": true,
+      "standard": "14"
+    }
+  ],
+  "inhalt": {
+    "fresh_meat": [
+      {
+        "list_channel": "{{list_channel}}",
+        "privacy_channel": "{{privacy_channel}}",
+        "verified_role": "{{verified_role}}",
+        "prey_role": "{{prey_role}}",
+        "days": "{{days}}"
+      }
+    ]
+  }
+}
